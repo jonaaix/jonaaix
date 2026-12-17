@@ -3,7 +3,6 @@
 I am a Full Stack Software Engineer with 10+ years of experience in developing enterprise applications, mobile apps and open-source software.<br>
 😍 Preferred: Angular, Laravel, Shopware 6, Docker, Ionic, ReactiveX<br>
 🐢 Creating WordPress Websites since 2009<br>
-🎓 Active Studies: Mechanical Engineering @ RWTH Aachen University<br>
 🛠 Other Skills: Adobe Photoshop, Illustrator, InDesign, PTC Creo<br>
 
 ---
